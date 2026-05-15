@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/bg_cart">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar Dados"
+        android:textColor="@color/primary_yellow"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/et_reg_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nome Completo"
+        android:background="@drawable/bg_edittext"
+        android:padding="12dp"
+        android:textColor="@color/navy_blue"
+        android:layout_marginBottom="12dp"
+        android:inputType="textPersonName"/>
+
+    <EditText
+        android:id="@+id/et_reg_address"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Endereço de Entrega"
+        android:background="@drawable/bg_edittext"
+        android:padding="12dp"
+        android:textColor="@color/navy_blue"
+        android:layout_marginBottom="12dp"
+        android:inputType="textPostalAddress"/>
+
+    <EditText
+        android:id="@+id/et_reg_whatsapp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="WhatsApp"
+        android:background="@drawable/bg_edittext"
+        android:padding="12dp"
+        android:textColor="@color/navy_blue"
+        android:inputType="phone"/>
+
+</LinearLayout>

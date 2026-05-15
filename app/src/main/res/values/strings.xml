@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Hamburgueriaz V2</string>
+    <string name="nome_cliente">Nome do Cliente</string>
+    <string name="hint_nome">Digite seu nome</string>
+    <string name="adicionais">Adicionais</string>
+    <string name="bacon">Bacon</string>
+    <string name="queijo">Queijo</string>
+    <string name="alface">Alface</string>
+    <string name="quantidade">Quantidade</string>
+    <string name="resumo_pedido">Resumo do Pedido</string>
+    <string name="preco_total">Preço Total: R$ 0,00</string>
+    <string name="enviar_pedido">Enviar Pedido</string>
+</resources>

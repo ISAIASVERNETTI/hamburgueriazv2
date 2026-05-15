@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fundo Azul Marinho para o topo -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/white"
+                android:startColor="@color/ocean_light" />
+        </shape>
+    </item>
+
+    <!-- Detalhe da Âncora no canto -->
+    <item
+        android:width="200dp"
+        android:height="200dp"
+        android:alpha="0.1"
+        android:drawable="@drawable/ic_nautical_anchor"
+        android:gravity="bottom|end"
+        android:bottom="-50dp"
+        android:right="-50dp" />
+
+</layer-list>
